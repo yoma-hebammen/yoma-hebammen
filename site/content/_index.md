@@ -1,9 +1,9 @@
 ---
-title: STEFFI UND KATJA
+title: STEFFI
 image: /upload/home.jpg
 image_mobile: /upload/home-mobile.jpg
 ---
-Als freiberufliche Hebammen in Winterthur in der Schwangerschaft und im Wochenbett für euch da.
+Als freiberufliche Hebamme in der Schwangerschaft und im Wochenbett für euch da.
 
 **NEWS:**
 
